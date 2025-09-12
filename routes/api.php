@@ -46,8 +46,6 @@ Route::get('/admin/reports/sales',function(){
     ]);
 })->middleware('auth:sanctum');
 
-
-
 Route::get('/teste',function(){
     return Recipe::with(['user'])->get();
 });
